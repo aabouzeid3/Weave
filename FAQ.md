@@ -67,13 +67,13 @@ No. Weave does not display ads or collect app analytics or crash reports. Apple 
 
 ## How do I delete my data?
 
-Contact [ahmedabouzid3@gmail.com](mailto:ahmedabouzid3@gmail.com) for help removing saved words, cached definitions, and iCloud data using the controls available in your app version and Apple settings. Uninstalling the app should not be treated as confirmation that iCloud data or backups are erased. The developer may not be able to directly erase your iCloud records.
+Contact Ahmed Abouzid for help removing saved words, cached definitions, and iCloud data using the controls available in your app version and Apple settings. Uninstalling the app should not be treated as confirmation that iCloud data or backups are erased. The developer may not be able to directly erase your iCloud records.
 
 You can also request deletion of support correspondence. Apple purchase records and dictionary-provider logs are governed by those providers' policies. Data deletion does not cancel subscriptions.
 
 ## How can I contact support?
 
-Email Ahmed Abouzid at [ahmedabouzid3@gmail.com](mailto:ahmedabouzid3@gmail.com). Describe the issue and, if relevant, include your app version and device model. Do not send passwords or payment card details.
+Contact Ahmed Abouzid at www.Twitter.com/aabz0. Describe the issue and, if relevant, include your app version and device model. Do not send passwords or payment card details.
 
 ---
 
